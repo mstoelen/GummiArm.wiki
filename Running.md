@@ -45,7 +45,7 @@
 
 * The arm should now be controllable with Cartesian velocities
 
-####7 (optional): Startup Spacenavigator joystick driver
+####7: Startup Spacenavigator joystick driver (optional)
     
      `roslaunch gummi_teleop spacenav.launch`
 
