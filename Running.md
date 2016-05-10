@@ -39,6 +39,7 @@
      `roslaunch gummi_interface gummi.launch`
 
 * The arm should now be controllable with joint velocities
+* You can also write your own script to do something else with the arm!
 
 ####6: Startup GummiArm teleoperation node (optional)
 * The teleoperation node does the inverse kinematics for the arm:
