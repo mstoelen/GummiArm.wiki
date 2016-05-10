@@ -1,0 +1,16 @@
+* Clone GummiArm repository, e.g.:
+
+    `git clone https://github.com/mstoelen/GummiArm.git`
+
+* Install ROS dependencies (tested on Indigo):
+    * dynamixel_motor: http://wiki.ros.org/dynamixel_motor, e.g.:
+
+    `sudo apt-get install ros-indigo-dynamixel-motor`
+
+    * spacenav_node: http://wiki.ros.org/spacenav_node, e.g.:
+
+    `sudo apt-get install ros-indigo-spacenav-node`
+
+    * ROS MoveIt!: http://moveit.ros.org/install/
+
+* Build with catkin_make (e.g. from 'GummiArm/orchestration/packages')
