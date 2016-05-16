@@ -1,6 +1,15 @@
-![Printable parts.](https://github.com/mstoelen/GummiArm/blob/master/media/web/gummi_parts_160516.jpg)
+![Layout of the GummiArm.](https://github.com/mstoelen/GummiArm/blob/master/media/web/gummi_layout_160516.jpg)  
+  
+The GummiArm is actuated by Robotis Inc (Irvine, CA, USA) Dynamixel servos, see figure above. There are 5 Degrees Of Freedom (DOF) with an agonist-antagonist setup, i.e. with 2 Dynamixel servos pulling on tendons that work against each other. Kind of like the human body, with biceps and triceps actuating on the elbow joint. 2 joints are directly driven by a servo, and 1 servo is included to drive a hand.  
 
-The GummiArm structure is made of PLA plastic, and is printable on hobby-grade 3D printers. See parts for arm above. The first prototype was printed on a BQ (Madrid, Spain) Prusa i3 Hephestos printer with 20% infill. The full set of parts is available in the repository as FreeCAD files (.FCStd). You can get FreeCAD here: http://www.freecadweb.org/
+![Printable parts.](https://github.com/mstoelen/GummiArm/blob/master/media/web/gummi_parts_160516.jpg)  
 
-Under construction!
+The GummiArm structure is made of PLA plastic, and is printable on hobby-grade 3D printers. See all parts for arm above. The first prototype was printed on a BQ (Madrid, Spain) Prusa i3 Hephestos printer with 20% infill. The full set of parts is available in the repository as FreeCAD files (.FCStd). You can get FreeCAD here: http://www.freecadweb.org/
+
+
+
+
+
+
+
 
