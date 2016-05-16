@@ -1,6 +1,6 @@
 ![Layout of the GummiArm.](https://github.com/mstoelen/GummiArm/blob/master/media/web/gummi_layout_160516.jpg)  
   
-The GummiArm is actuated by Robotis Inc (Irvine, CA, USA) Dynamixel servos, see figure above. There are 5 Degrees Of Freedom (DOF) with an agonist-antagonist setup, i.e. with 2 Dynamixel servos pulling on tendons that work against each other. Kind of like the human body, with biceps and triceps actuating on the elbow joint. 2 joints are directly driven by a servo, and 1 servo is included to drive a hand.  
+The GummiArm is actuated by Robotis Inc (Irvine, CA, USA) Dynamixel servos, see figure above. There are 5 joints with an agonist-antagonist setup, i.e. each with 2 Dynamixel servos pulling on tendons that work against each other. Kind of like the human body, with biceps and triceps actuating on the elbow joint. 2 joints are directly driven by a servo, and 1 extra servo is included in the forearm to drive a hand.  
 
 ![Printable parts.](https://github.com/mstoelen/GummiArm/blob/master/media/web/gummi_parts_160516.jpg)  
 
