@@ -1,4 +1,4 @@
-Thinking about building one? Keep reading! The GummiArm is fully open source, and we welcome replications and improvements.
+Thinking about building one? Keep reading! The GummiArm is fully open source, and we encourage both replications and improvements.
 
 ![Layout of the GummiArm.](https://github.com/mstoelen/GummiArm/blob/master/media/web/gummi_layout_160516.jpg)  
   
