@@ -8,6 +8,7 @@ The arm is actuated by Dynamixel servos from Robotis Inc (Irvine, CA, USA), see 
 
 The arm structure is made of PLA plastic, and is printable on hobby-grade 3D printers. See all parts for arm above (v2.2.0). The first prototype was printed on a BQ (Madrid, Spain) Prusa i3 Hephestos printer with 20% infill. The full set of parts is available in the repository as FreeCAD files (.FCStd). You can get FreeCAD here: http://www.freecadweb.org/
 
+This page is under construction!
 
 
 
