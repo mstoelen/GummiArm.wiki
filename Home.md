@@ -2,4 +2,4 @@ Welcome to the GummiArm wiki, the **organic documentation** for the GummiArm pro
 
 The wiki is also included as a submodule in the repository, under **media/docs**.
 
-![FreeCAD model of GummiArm](https://github.com/mstoelen/GummiArm/blob/master/media/timelapse/gummi_170216.png)
+![FreeCAD model of the GummiArm](https://github.com/mstoelen/GummiArm/blob/master/media/web/gummi_170216.jpg)
