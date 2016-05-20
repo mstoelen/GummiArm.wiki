@@ -14,3 +14,5 @@
     * ROS MoveIt!: http://moveit.ros.org/install/
 
 * Build with catkin_make (e.g. from 'GummiArm/orchestration/packages')
+
+* Now checkout the [Running](https://github.com/mstoelen/GummiArm/wiki/Running) page for further instructions
