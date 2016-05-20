@@ -2,7 +2,7 @@
 
     `git clone https://github.com/mstoelen/GummiArm.git`
 
-* Install ROS dependencies (tested on Indigo):
+* Install ROS dependencies (assuming ROS Indigo installed):
     * dynamixel_motor: http://wiki.ros.org/dynamixel_motor, e.g.:
 
     `sudo apt-get install ros-indigo-dynamixel-motor`
