@@ -8,7 +8,9 @@ The arm is actuated by Dynamixel servos from Robotis Inc (Irvine, CA, USA), see 
 
 The arm structure is made of PLA plastic, and is printable on hobby-grade 3D printers. See all parts for arm above (v2.2.0). The first prototype was printed on a BQ (Madrid, Spain) Prusa i3 Hephestos printer with 20% infill. The full set of parts is available in the repository as FreeCAD files (.FCStd). You can get FreeCAD here: http://www.freecadweb.org/
 
-**This page is under construction!**
+![The GummiArm in assembly](https://github.com/mstoelen/GummiArm/blob/master/media/web/gummi_in_assembly.jpg)
+
+The tendons are made of a rubbery Filaflex 2.85mm filament from Recreus (La Torreta, Spain), with a 1.5 mm nylon thread twinned around it. This enables the antagonist joints to increase their stiffness through co-contracting the opposing actuators pulling on the tendons. There are two 140 mm slewing bearings integrated in the arm, obtained from Trossen Robotics (Downers Grove, IL, USA).
 
 
 
