@@ -53,4 +53,4 @@
 
     `roslaunch gummi_teleop spacenav.launch`
 
-* You should now have control of the arm with the SpaceNavigator joystick
+* You should now have control of the arm with the SpaceNavigator joystick. Like [this](https://youtu.be/QEHxqkwRZZE).
