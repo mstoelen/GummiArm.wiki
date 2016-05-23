@@ -2,6 +2,8 @@
 
     `git clone https://github.com/mstoelen/GummiArm.git`
 
+* Install SciPy (needed for arm calibration): https://www.scipy.org/install.html
+
 * Install ROS dependencies (assuming ROS Indigo installed):
     * dynamixel_motor: http://wiki.ros.org/dynamixel_motor, e.g.:
 
