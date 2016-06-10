@@ -12,7 +12,7 @@ The arm structure is made of PLA plastic, and is printable on hobby-grade 3D pri
 
 The tendons are made of a rubbery Filaflex 2.85 mm filament from Recreus (La Torreta, Spain), with a 1.5 mm nylon thread twinned around it. This enables the antagonist joints to increase their stiffness through co-contracting the opposing actuators pulling on the tendons. There are two 140 mm slewing bearings in the arm, obtained from Trossen Robotics (Downers Grove, IL, USA).
 
-The Dynamixel servos are controlled using the USB2Dynamixel device, and the corresponding ROS package. See the [Installing](https://github.com/mstoelen/GummiArm/wiki/Installing) page for instructions.
+The Dynamixel servos are controlled using the USB2Dynamixel device, and the corresponding ROS package. See the [Installing](https://github.com/mstoelen/GummiArm/wiki/Installing) page for instructions, and the [Citing](https://github.com/mstoelen/GummiArm/wiki/Citing) page for providing attribution.
 
 
 
