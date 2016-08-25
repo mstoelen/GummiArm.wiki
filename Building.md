@@ -14,6 +14,8 @@ The tendons are made of a rubbery Filaflex 2.85 mm filament from Recreus (La Tor
 
 The Dynamixel servos are controlled using the USB2Dynamixel device, and the corresponding ROS package. See the [Installing](https://github.com/mstoelen/GummiArm/wiki/Installing) page for instructions, and the [Citing](https://github.com/mstoelen/GummiArm/wiki/Citing) page for providing attribution.
 
+Detailed build instructions on the way! See progress <a href="http://htmlpreview.github.com/?https://github.com/mstoelen/GummiArm/blob/master/media/instructions/build.html">here</a>.
+
 
 
 
