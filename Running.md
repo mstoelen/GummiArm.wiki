@@ -17,7 +17,9 @@
 
 * Repeat above command after connecting each USB2Dynamixels. Make a note of the unique USB ports names added
 
-* Set corresponding unique ports (`port_name`) in `orchestration/packages/src/gummi_dynamixel/launch/manager.launch`
+* Set corresponding unique ports (`port_name`) in 
+
+   `orchestration/packages/src/gummi_dynamixel/launch/manager.launch`
 
 * Add the current user to the `dialout` group (allowing it to access the USB2Dynamixel adapter), e.g.:
 
