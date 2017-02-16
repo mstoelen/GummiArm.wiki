@@ -20,6 +20,10 @@
 
 * Set corresponding ports in orchestration/packages/src/gummi_dynamixel/launch/manager.launch
 
+####Before continuing, make sure you source the `setup.bash` file for your workspace (for each terminal window), e.g.:
+
+`source orchestration/packages/devel/setup.bash`
+
 ####4. Startup Dynamixel manager and controllers
 * Launch Dynamixel manager:
 
@@ -28,10 +32,6 @@
 * Launch Dynamixel controllers:
 
     `roslaunch gummi_dynamixel controllers.launch`
-
-* Note: Make sure you source the setup.bash file for your workspace (for each terminal window), e.g.:
-
-    `source orchestration/packages/devel/setup.bash`
 
 ####5. Startup GummiArm interface node 
 * The arm will go through a startup sequence, tensioning each tendon, then to resting pose:
