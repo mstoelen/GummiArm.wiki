@@ -7,18 +7,21 @@
 * Recommend a 10A minimum supply
 
 ####3. Connect USB2Dynamixels and give permissions
-* Check which USB ports are used, e.g.: 
+* Before plugging in the USB2Dynamixels, check if there are already ttyUSB systems listed, e.g.:
 
     `ls /dev/ttyUSB*`
 
-* Plug in USB2Dynamixels and repeat above command after each. Make a note of USB ports added
-* Change permissions of these ports, e.g.
+* Connect the USB2Dynamixel, run the command above again and check for their unique names, e.g.:
 
-    `sudo chmod 777 /dev/ttyUSB0`
+    `ls -la /dev/serial/by-id`
 
-    `sudo chmod 777 /dev/ttyUSB1`
+* Repeat above command after connecting each USB2Dynamixels. Make a note of the unique USB ports names added
 
-* Set corresponding ports in orchestration/packages/src/gummi_dynamixel/launch/manager.launch
+* Set corresponding unique ports (`port_name`) in `orchestration/packages/src/gummi_dynamixel/launch/manager.launch`
+
+* Add the current user to the `dialout` group (allowing it to access the USB2Dynamixel adapter), e.g.:
+
+    `sudo usermod -a -G dialout $USER`
 
 ####Before continuing, make sure you source the `setup.bash` file for your workspace (for each terminal window), e.g.:
 
