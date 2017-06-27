@@ -4,6 +4,9 @@
 
 * Install SciPy (needed for arm calibration): https://www.scipy.org/install.html
 
+* Install WxGTK (needed for HMI):
+    `sudo  apt-get install python-wxgtk3.0`
+
 * Install ROS dependencies (assuming ROS Indigo installed):
     * dynamixel_motor: http://wiki.ros.org/dynamixel_motor, e.g.:
 
