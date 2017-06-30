@@ -25,6 +25,8 @@
 
     `sudo usermod -a -G dialout $USER`
 
+* Log out, then back in again for changes to take effect
+
 #### Before continuing, make sure you source the `setup.bash` file for your workspace (for each terminal window), e.g.:
 
 `source orchestration/packages/devel/setup.bash`
