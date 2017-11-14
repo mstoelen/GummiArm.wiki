@@ -21,4 +21,4 @@
 
 * Build with catkin_make (e.g. from 'GummiArm/orchestration/packages')
 
-* Now checkout the [Running](https://github.com/mstoelen/GummiArm/wiki/Running) page for further instructions
+* Now checkout the [configuring and testing joints](https://github.com/mstoelen/GummiArm/wiki/Configuring-and-testing-joints) page for further instructions
