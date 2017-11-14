@@ -54,7 +54,7 @@
 
 `roslaunch gummi_interface hmi.launch clone:=tarzan`
 
-#### 6. Startup GummiArm teleoperation node (optional)
+#### 6. Startup GummiArm teleoperation node (optional, note: possibly out-of-date as of 14/11/17)
 * Shut down the HMI node if already running.
 * Make sure the 'teleop' parameter in the 'gummi.yaml' file for your clone is set to 1, then restart the interface node.
 * The teleoperation node does the inverse kinematics for the arm:
