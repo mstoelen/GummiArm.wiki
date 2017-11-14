@@ -41,14 +41,22 @@
     `roslaunch gummi_dynamixel controllers.launch`
 
 #### 5. Startup GummiArm interface node 
-* The arm will go through a startup sequence, tensioning each tendon, then to resting pose:
+* The arm will go through a startup sequence, tensioning each tendon, then to resting pose. 
 
-     `roslaunch gummi_interface gummi.launch`
+     `roslaunch gummi_interface gummi.launch clone:=tarzan`
 
-* The arm should now be controllable with joint velocities
+* Note the 'clone' argument used. This will use the configuration files in the respective folder in the 'gummi_interface/config' folder.
+* The arm should now be controllable with joint positions
 * You can also write your own script to do something else with the arm!
 
+#### 5. Startup HMI node 
+* This node starts up a visual interface for controlling the joint angle (and co-contraction) of each joint, useful for testing the full arm and for recording specific joint poses.
+
+`roslaunch gummi_interface hmi.launch clone:=tarzan`
+
 #### 6. Startup GummiArm teleoperation node (optional)
+* Shut down the HMI node if already running.
+* Make sure the 'teleop' parameter in the 'gummi.yaml' file for your clone is set to 1, then restart the interface node.
 * The teleoperation node does the inverse kinematics for the arm:
 
      `roslaunch gummi_teleop teleop.launch`
