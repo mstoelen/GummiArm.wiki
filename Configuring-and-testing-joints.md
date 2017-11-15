@@ -1,5 +1,5 @@
 * Create a new folder with your clone name in 'gummi_interface/config', and copy content from previous clone, e.g. Tarzan.
-* *DO NOT* launch the arm for the first time without following the below configuration steps, as each arm will be assembled slightly differently (e.g. different tendons lengths).
+* **DO NOT** launch the arm for the first time without following the below configuration steps, as each arm will be assembled slightly differently (e.g. different tendons lengths).
 
 1. Configure and test each antagonist joint:
 
