@@ -2,7 +2,7 @@ Thinking about building one? Keep reading! The GummiArm is fully **open source**
 
 ![Layout of the GummiArm.](https://github.com/mstoelen/GummiArm/blob/master/media/web/gummi_layout_160516.jpg)  
   
-The arm is actuated by Dynamixel servos from Robotis Inc (Irvine, CA, USA), see figure above (v2.2.0). There are 5 agonist-antagonist joints, each with 2 Dynamixel servos pulling on tendons that work against each other. For example the biceps and triceps actuating on the elbow joint. 2 joints are directly driven by servos, and 1 servo is included in the forearm to drive a hand. In each agonist-antagonist joint there is an AX-12A servo with all its gears taken out that act as the encoder See tutorial for unmounting/mounting gears <a href="https://www.youtube.com/watch?v=W1sOavdmIus" title="here">here</a>.
+The arm is actuated by Dynamixel servos from Robotis Inc (Irvine, CA, USA), see figure above (v2.2.0). There are 5 agonist-antagonist joints, each with 2 Dynamixel servos pulling on tendons that work against each other. For example the biceps and triceps actuating on the elbow joint. 2 joints are directly driven by servos, and 1 servo is included in the forearm to drive a hand. In each agonist-antagonist joint there is an AX-12A servo with all its gears taken out that act as the encoder. See tutorial for unmounting/mounting gears <a href="https://www.youtube.com/watch?v=W1sOavdmIus" title="here">here</a>.
 
 ![Printable parts.](https://github.com/mstoelen/GummiArm/blob/master/media/web/gummi_parts_160516.jpg)  
 
