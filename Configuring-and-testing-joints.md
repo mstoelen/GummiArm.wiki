@@ -1,7 +1,9 @@
+* Create a new folder with your clone name in 'gummi_interface/config', and copy content from previous clone, e.g. Tarzan.
+* DO NOT launch the arm for the first time without following the below configuration low steps, as each arm will be assembled slightly differently (e.g. different tendons lengths).
+
 1. Configure and test each antagonist joint:
 
 * If MX-series servo (note: only antagonist joints), [configure for multi-turn](https://github.com/mstoelen/GummiArm/wiki/Configuring-MX-multi-turn).
-* Create a new folder with your clone name in 'gummi_interface/config', and copy content from previous clone, e.g. Tarzan.
 * TODO
 
 2. Configure and test each direct-drive joint (upper-arm roll, forearm-roll, and hand typically):
