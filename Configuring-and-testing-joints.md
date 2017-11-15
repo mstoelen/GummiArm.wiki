@@ -3,7 +3,7 @@
 
 1. Configure and test each **antagonist** joint:
 
-* If MX-series servo (note: only antagonist joints), [configure for multi-turn](https://github.com/mstoelen/GummiArm/wiki/Configuring-MX-multi-turn).
+* For all MX-series servos (note: only those used as actuators in antagonist joints), [configure for multi-turn](https://github.com/mstoelen/GummiArm/wiki/Configuring-MX-multi-turn).
 * TODO
 
 2. Configure and test each **direct-drive** joint (upper-arm roll, forearm-roll, and hand typically):
