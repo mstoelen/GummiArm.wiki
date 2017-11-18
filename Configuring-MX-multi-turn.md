@@ -5,6 +5,7 @@ To use multi-turn mode (which is an MX servo only capability), follow the below 
 * Set servo in multi-turn mode by using scripts here (note - a forked version): https://github.com/mstoelen/dynamixel_motor.git
 
 `./set_servo_config.py -p PORT --cw-angle-limit=4095 SERVO_ID`
+
 `./set_servo_config.py -p PORT --ccw-angle-limit=4095 SERVO_ID`
 
 * Then run same script to add multi-turn offset. This should correspond to that set in the corresponding configuration file in 'gummi_dynamixel/config'. For example 6143 used for 1080 degree range.
