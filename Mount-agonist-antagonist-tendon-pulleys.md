@@ -1,6 +1,6 @@
 1. Launch the script for configuring joints. This will simply set all direct-drive joints to zero degrees, and all antagonist joints to zero equilibrium and zero co-contraction:
 
-    'roslaunch gummi_interface configure.launch'
+    `roslaunch gummi_interface configure.launch`
 
 2. All actuation servos for antagonist joints should now be powered, and all servos used as encoders should have torque off (no whining sound when moving arm).
 
