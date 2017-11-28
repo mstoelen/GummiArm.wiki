@@ -1,4 +1,4 @@
-Initial conditions: Unscrew the pulleys so they look as shown in the figure below, do not unscrew the centre bolt that holds the pulley together, instead, unscrew the four bolts that attach the pulley to the horn.                             
+Initial conditions: Unscrew the pulleys so they look as shown in the figure below. Note: do not unscrew the centre bolt that holds the pulley together, instead, unscrew the four bolts that attach the pulley to the horn.                             
 [[/images/Mount-agonist-antagonist-pulleys-00.jpg|ALT TEXT]]
 
 1. Launch the script for configuring joints. This will simply set all direct-drive joints to zero degrees, and all antagonist joints to zero equilibrium and zero co-contraction:
@@ -8,6 +8,10 @@ Initial conditions: Unscrew the pulleys so they look as shown in the figure belo
 2. All actuation servos for antagonist joints should now be powered, and all servos used as encoders should have torque off (no whining sound when moving arm).
 
 3. Now manually move the joint to its extreme desired maximum and minimum, and pick out the approximate half-way pose. This will be defined as our approximate zero equilibrium point.
+|Lower limit |Upper limit |Equilibrium position |
+|:----------:|:----------:|:-------------------:|
+[[/images/Mount-agonist-antagonist-pulleys-01.jpg|ALT TEXT]]
+[[/images/Mount-agonist-antagonist-pulleys-01.jpg|ALT TEXT]][[/images/Mount-agonist-antagonist-pulleys-02.jpg|ALT TEXT]][[/images/Mount-agonist-antagonist-pulleys-03.jpg|ALT TEXT]]
 
 4. Now, mount each tendon wheel (with tendons attached) to the respective actuators (e.g. biceps and triceps for the elbow antagonist joint), taking into account the following:
 
