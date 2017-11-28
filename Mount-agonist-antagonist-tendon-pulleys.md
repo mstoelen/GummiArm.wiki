@@ -1,4 +1,4 @@
-[Initial condition](/images/Mount-agonist-antagonist-pulleys-00.jpg "Initial condition") 1. Launch the script for configuring joints. This will simply set all direct-drive joints to zero degrees, and all antagonist joints to zero equilibrium and zero co-contraction:
+[Initial condition][[/images/path/to/image.ext|ALT TEXT]] 1. Launch the script for configuring joints. This will simply set all direct-drive joints to zero degrees, and all antagonist joints to zero equilibrium and zero co-contraction:
 
     `roslaunch gummi_interface configure.launch`
 
