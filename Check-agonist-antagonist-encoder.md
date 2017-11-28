@@ -12,6 +12,6 @@
 
 ![Layout of the GummiArm.](https://github.com/mstoelen/GummiArm/blob/master/media/web/gummi_layout_160516.jpg)
 
-5. Now check that the encoder reads positive and negative values correctly, according to the diagram here: TODO.
+5. Now check that the encoder reads positive and negative values correctly, according to the diagram above. Use the right-hand-rule on the joint axes displayed in the diagram. That is, point your right-hand thumb along the axis, and your remaining fingers will curl in the positive joint angle direction.
 
 6. If the encoder is mounted in reverse, you can either physically flip it, or change the sign of the 'signEncoder' parameter in the respective joint configuration file (e.g. 'elbow.yaml').
