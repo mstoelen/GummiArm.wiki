@@ -12,6 +12,6 @@
     * Then you should [check the encoders are mounted correctly](https://github.com/mstoelen/GummiArm/wiki/Check-agonist-antagonist-encoder).
     * Now mount the pulley-wheels (assuming tendons are already attached to the pulley-wheels) on the antagonist actuators and test them, following [steps here](https://github.com/mstoelen/GummiArm/wiki/Mount-agonist-antagonist-tendon-pulleys).
     * Then test the movement direction of each actuator servo, following steps here: TODO
-    * Finally, run the closed-loop joint controller, by following steps here: TODO
+    * Finally, configure and test the closed-loop joint controller, by following steps here: TODO
 
 4. Now you should be ready to get the arm [running](https://github.com/mstoelen/GummiArm/wiki/Running).
