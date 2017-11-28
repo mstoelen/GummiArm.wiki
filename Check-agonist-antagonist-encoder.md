@@ -11,3 +11,5 @@
 4. Now physically move the joint to the approximate zero joint angle, see diagram here for all joints: TODO. Make sure the encoder also reads close to 0 (radians) when in this position.
 
 5. Now check that the encoder reads positive and negative values correctly, according to the diagram here: TODO.
+
+6. If the encoder is mounted in reverse, you can either physically flip it, or change the sign of the 'signEncoder' parameter in the respective joint configuration file (e.g. 'elbow.yaml').
