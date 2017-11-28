@@ -13,4 +13,4 @@
     * Turn wheel until tendon no longer has any slack, but without extending rubber part significantly
     * Mount wheel with 4 bolts to servo actuator horn, and repeat the process for the antagonist actuator
 
-5. Repeat 1-4 for all antagonist joints.
+5. Repeat steps 1-4 for all antagonist joints.
