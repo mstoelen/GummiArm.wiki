@@ -8,6 +8,6 @@
 
 3. Look for the 'state' topic of the encoder in question, for example '/elbow_encoder_controller/state'. Plot the 'current_pos' value.
 
-4. Now move the joint to the approximate zero joint angle, see diagram here for all joints: TODO. Make sure the encoder also reads close to 0 (radians) when in this position.
+4. Now physically move the joint to the approximate zero joint angle, see diagram here for all joints: TODO. Make sure the encoder also reads close to 0 (radians) when in this position.
 
 5. Now check that the encoder reads positive and negative values correctly, according to the diagram here: TODO.
