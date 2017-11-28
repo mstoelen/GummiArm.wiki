@@ -15,7 +15,7 @@ Initial conditions: Unscrew the pulleys so they look as shown in the figure belo
 
 4. Mount each pulley-wheel (with tendons attached) to the respective actuators (e.g. biceps and triceps for the elbow antagonist joint), taking into account the following:
 
-    * The direction of turning of each tendon wheel, and what side tendon is fed into tendon-wheel. See overview here: TODO
+    * The direction of turning of each tendon wheel, and what side tendon is fed into tendon-wheel. See [overview here](https://github.com/mstoelen/GummiArm/wiki/)
     * While holding joint in the approximate zero equilibrium pose, place tendon-wheel on one actuator horn and turn wheel until tendon no longer has any slack, but is not stretched, as shown in the image below. 
 Fix the position by screwing in 1 of the 4 bolts
 
