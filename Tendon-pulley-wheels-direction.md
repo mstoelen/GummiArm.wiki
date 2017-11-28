@@ -1,2 +1,2 @@
-Tendon pulley-wheel should be mounted with the tendon towards the body. 
-At the joint equilibrium position, tendons should display no slack, but it should not be stretched. 
+Tendon pulley-wheels should be mounted with the tendons as shown in the images below.  
+At the joint equilibrium position, tendons should neither display any slack or be stretched. 
