@@ -1,9 +1,5 @@
-Initial conditions: Unscrew the pulleys so they |[[/images/Mount-agonist-antagonist-pulleys-00.jpg|ALT TEXT]]
-look as shown in the figure below, do not       |
-unscrew the centre bolt that holds the          |
-pulley together, instead, unscrew the four bolts| 
-that attach the                                 |
-pulley to the horn.                             |
+Initial conditions: Unscrew the pulleys so they look as shown in the figure below, do not unscrew the centre bolt that holds the pulley together, instead, unscrew the four bolts that attach the pulley to the horn.                             
+[[/images/Mount-agonist-antagonist-pulleys-00.jpg|ALT TEXT]]
 
 1. Launch the script for configuring joints. This will simply set all direct-drive joints to zero degrees, and all antagonist joints to zero equilibrium and zero co-contraction:
 
