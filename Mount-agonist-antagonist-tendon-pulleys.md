@@ -7,7 +7,7 @@ Initial conditions: Unscrew the pulleys so they look as shown in the figure belo
 
 2. All actuation servos for antagonist joints should now be powered, and all servos used as encoders should have torque off (no whining sound when moving arm).
 
-3. Now manually move the joint to its extreme desired maximum and minimum, and pick out the approximate half-way pose. This will be defined as our approximate zero equilibrium point.
+3. Now manually move the joint to its extreme desired maximum and minimum, and pick out the approximate half-way pose. This will be defined as our approximate zero equilibrium pose.
 
 [[/images/Mount-agonist-antagonist-pulleys-01.jpg|ALT TEXT]]
 [[/images/Mount-agonist-antagonist-pulleys-02.jpg|ALT TEXT]]
