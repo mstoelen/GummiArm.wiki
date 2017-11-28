@@ -8,6 +8,6 @@
 2. Configure and test each **antagonist** joint:
 
 * For all MX-series servos (note: only those used as actuators in antagonist joints), [configure for multi-turn](https://github.com/mstoelen/GummiArm/wiki/Configuring-MX-multi-turn).
-* Now mount the pulley-wheels (assume tendons are already attached to pulley-wheels) on the antagonist actuators, following [steps here](https://github.com/mstoelen/GummiArm/wiki/Mount-agonist-antagonist-tendon-pulleys).
+* Now mount the pulley-wheels (assuming tendons are already attached to the pulley-wheels) on the antagonist actuators, following [steps here](https://github.com/mstoelen/GummiArm/wiki/Mount-agonist-antagonist-tendon-pulleys).
 
 3. Now you should be ready to get the arm [running](https://github.com/mstoelen/GummiArm/wiki/Running).
