@@ -19,10 +19,9 @@ Initial conditions: Unscrew the pulleys so they look as shown in the figure belo
     * While holding joint in the approximate zero equilibrium pose, place tendon-wheel on one actuator horn and turn wheel until tendon no longer has any slack, but is not stretched, as shown in the image below. 
 Fix the position by screwing in 1 of the 4 bolts
 
-[[/images/Mount-agonist-antagonist-pulleys-04.jpg|ALT TEXT]]
-
     * Mount the pulley-wheel by screwing the 4 bolts to the actuator's horn. This step might be easier with the tendons off their track as shown in the image below. Repeat the process for the antagonist actuator
 
+[[/images/Mount-agonist-antagonist-pulleys-04.jpg|ALT TEXT]]
 [[/images/Mount-agonist-antagonist-pulleys-05.jpg|ALT TEXT]]
 
 5. Repeat steps 1-4 for all antagonist joints.
