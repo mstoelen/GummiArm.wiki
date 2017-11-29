@@ -4,11 +4,9 @@ Tendon pulley-wheels should be mounted with the tendons as shown in the images b
 
 [[/images/Tendon-pulley-wheels-direction-shoulder-flexion-01.jpg|ALT TEXT]] [[/images/Tendon-pulley-wheels-direction-shoulder-flexion-02.jpg|ALT TEXT]]
 
-* Shoulder horizontal abduction/adduction: 
-TODO
-
 * Shoulder abduction/adduction: inwards as shown hereunder
 
+[[/images/Tendon-pulley-wheels-direction-shoulder-abduction-01.jpg|ALT TEXT]] [[/images/Tendon-pulley-wheels-direction-shoulder-abduction-02.jpg|ALT TEXT]]
 
 * Elbow: towards the body as shown hereunder 
 
