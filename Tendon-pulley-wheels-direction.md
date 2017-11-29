@@ -1,6 +1,6 @@
 Tendon pulley-wheels should be mounted with the tendons as shown in the images below.  
 
-* Shoulder flexion: outwards from the body as shown hereunder 
+* Shoulder flexion: towards the body as shown hereunder 
 
 [[/images/Tendon-pulley-wheels-direction-shoulder-flexion-01.jpg|ALT TEXT]] [[/images/Tendon-pulley-wheels-direction-shoulder-flexion-02.jpg|ALT TEXT]]
 
