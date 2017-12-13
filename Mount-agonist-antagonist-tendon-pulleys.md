@@ -4,6 +4,8 @@ Initial conditions: Unscrew the pulleys so they look as shown in the figure belo
 
 **Warning:** If this is the first time you start the robot up, please unscrew all pulleys for all antagonist joints before launching the below script.
 
+**Note:** The below steps assume you have the servo motors connected, powered and with controllers launched ok. See steps 1-4 here: https://github.com/mstoelen/GummiArm/wiki/Running
+
 1. Launch the script for configuring joints. This will simply set all direct-drive joints to zero degrees, and all antagonist joints to zero equilibrium and zero co-contraction:
 
     `roslaunch gummi_interface configure.launch`
