@@ -5,9 +5,9 @@
 
 * Now launch the following script to test the closed-loop controller for each antagonist joint. The script will ask you to enter a co-contraction level, then will servo to approx. 10 degrees from the min joint limit and then approx. 10 degrees from the max limit.
 
-**WARNING:** Stay close to the power supply when doing this the first time, so you can quickly shut it down in case of a faulty configuration.
+**Warning:** Stay close to the power supply when doing this the first time, so you can quickly shut it down in case of a faulty configuration.
 
-**WARNING:** When testing the shoulder_roll joint the arm will make a wide swing with the arm, up over the shoulder. Suggest supporting the arm during the movement, as the elbow and wrist might be in a low co-contraction configuration, and might wobble.
+**Warning:** When testing the shoulder_roll joint the arm will make a wide swing with the arm, up over the shoulder. Suggest supporting the arm during the movement, as the elbow and wrist might be in a low co-contraction configuration, and might wobble.
 
 
     `roslaunch gummi_interface test_antagonist.launch`
