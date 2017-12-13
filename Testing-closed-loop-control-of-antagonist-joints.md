@@ -1,9 +1,13 @@
 * First make sure you have started all servo controllers successfully, and run the configure script (this will start each joint at zero angle or equilibrium point):
 
-TODO
+
+    `roslaunch gummi_interface configure.launch`
 
 * Now launch the following script to test the closed-loop controller for each antagonist joint. The script will ask you to enter a co-contraction level, then will servo to approx. 10 degrees from the max joint limit and then approx. 10 degrees from the min limit.
 
 **WARNING:** Stay close to power supply when doing this the first time, in case of a faulty configuration.
 
-TODO
+
+    `roslaunch gummi_interface test_antagonist.launch`
+
+* The script will keep moving the joint until you shut it down (ctrl-c). Try the joint at different co-contraction levels. If the movement is reasonable smooth (at least at high co-contraction levels), you are done. The PID parameters can be found in the configuration .yaml file for each joint.
