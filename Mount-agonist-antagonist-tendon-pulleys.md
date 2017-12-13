@@ -1,5 +1,7 @@
-Initial conditions: Unscrew the pulleys so they look as shown in the figure below. Note: do not unscrew the centre bolt that holds the pulley together, instead, unscrew the four bolts that attach the pulley to the horn.                             
+Initial conditions: Unscrew the pulleys so they look as shown in the figure below. 
+Note: do not unscrew the centre bolt that holds the pulley together, instead, unscrew the four bolts that attach the pulley to the horn.                             
 [[/images/Mount-agonist-antagonist-pulleys-00.jpg|ALT TEXT]]
+Warning: If this is the first time you start the robot up, please unscrew all pulleys for all antagonist joints before launching the below script.
 
 1. Launch the script for configuring joints. This will simply set all direct-drive joints to zero degrees, and all antagonist joints to zero equilibrium and zero co-contraction:
 
