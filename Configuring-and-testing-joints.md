@@ -7,7 +7,7 @@
     * Ensure the servo horns are mounted according to specifications (notch on servo horn lining up with notch on servo axle for MX servos)
     * Manually move each servo to its zero position (notch on axel/horn pointing upwards to top of servo).
     * Now mount the respective next link according to drawing [here](https://github.com/mstoelen/GummiArm/wiki/Building). These are the zero positions.
-    * When following steps for configuring antagonist joints below, direct drive joints will startup at this pose.
+    * When following steps for configuring antagonist joints below, direct drive joints will startup at these positions.
 
 3. Configure and test each **antagonist** joint:
 
