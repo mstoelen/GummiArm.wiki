@@ -4,7 +4,9 @@
 
 2. Configure and test each **direct-drive** joint (upper-arm roll, forearm-roll, and hand typically):
 
-    * TODO
+    * Ensure the servo horns are mounted according to specifications (notch lining up with notch on servo axle for MX servos)
+    * Manually move each servo to its zero position (notch on axel/horn pointing upwards to top of servo).
+    * Now mount the respective next link according to drawing [here](https://github.com/mstoelen/GummiArm/wiki/Building).
 
 3. Configure and test each **antagonist** joint:
 
