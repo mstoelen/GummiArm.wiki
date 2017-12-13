@@ -12,4 +12,6 @@
 
     `roslaunch gummi_interface test_antagonist.launch`
 
+* The standard names for the antagonist joints are: *shoulder_yaw*, *shoulder_roll*, *shoulder_pitch*, *elbow*, and *wrist*.
+
 * The script will keep moving the joint until you shut it down (ctrl-c). Try the joint at different co-contraction levels. If the movement is reasonable smooth (at least at high co-contraction levels), you are done. The PID parameters can be found in the configuration .yaml file for each joint.
