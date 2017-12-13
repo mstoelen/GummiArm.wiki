@@ -5,7 +5,7 @@
 
 * Now launch the following script to test the closed-loop controller for each antagonist joint. The script will ask you to enter a co-contraction level, then will servo to approx. 10 degrees from the max joint limit and then approx. 10 degrees from the min limit.
 
-**WARNING:** Stay close to power supply when doing this the first time, in case of a faulty configuration.
+**WARNING:** Stay close to the power supply when doing this the first time, so you can quickly shut it down in case of a faulty configuration.
 
 
     `roslaunch gummi_interface test_antagonist.launch`
