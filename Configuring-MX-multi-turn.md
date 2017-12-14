@@ -10,6 +10,6 @@ To use multi-turn mode (which is an MX servo only capability), follow the below 
 
 * Then run same script to add multi-turn offset. This should correspond to half the total of steps used, e.g. 12285 if using full range of 6 turns (4095*6=24570 steps). 
 
-**Note:** It should always be 2048 steps less than the 'init' parameter set in the corresponding joint config file in 'gummi_dynamixel/config', to enable the servo to always startup at 180 degrees. This is important to make sure the tendon wheel spools in the right direction when powering the robot on (assuming tendon the configuration steps in the wiki has been followed).
+**Note:** It should always be 2048 steps less than the 'init' parameter set in the corresponding joint config file in 'gummi_dynamixel/config', to enable the servo to always startup at 180 degrees. This is important to make sure the tendon wheel spools in the right direction when powering the robot on (assuming the configuration steps in the wiki has been followed).
 
 `./set_servo_config.py -p PORT --mt-offset=12285 SERVO_ID`
