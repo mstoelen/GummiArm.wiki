@@ -8,6 +8,6 @@ To use multi-turn mode (which is an MX servo only capability), follow the below 
 
 `./set_servo_config.py -p PORT --ccw-angle-limit=4095 SERVO_ID`
 
-* Then run same script to add multi-turn offset. This should correspond to that set in the corresponding configuration file in 'gummi_dynamixel/config'. For example 6143 used for 1080 degree range.
+* Then run same script to add multi-turn offset. This should correspond to half the total of steps used for encoder. **Note:** It should be the value set in'gummi_dynamixel/config' minus 2048, to enable the servo to always startup at 180 degrees. This is important to make sure the tendon wheel spools correctly when powering robot on.
 
-`./set_servo_config.py -p PORT --mt-offset=6143 SERVO_ID`
+`./set_servo_config.py -p PORT --mt-offset=12285 SERVO_ID`
