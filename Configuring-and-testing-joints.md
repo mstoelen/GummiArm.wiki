@@ -1,4 +1,4 @@
-1.  Create a new folder with your clone name in 'gummi_interface/config', and copy content from previous clone, e.g. Tarzan.
+1.  Create a new folder with your clone name in 'gummi_interface/config', and copy content from the 'template' folder, e.g. 'gummi_interface/config/tarzan'.
 
 **Warning:** Do not launch the arm for the first time without following the below configuration steps, as each arm will be assembled slightly differently (e.g. different tendon lengths).
 
