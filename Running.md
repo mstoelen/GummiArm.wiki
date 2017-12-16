@@ -53,19 +53,3 @@
 * This node starts up a visual interface for controlling the joint angle (and co-contraction) of each joint, useful for testing the full arm and for recording specific joint poses.
 
 `roslaunch gummi_interface hmi.launch clone:=tarzan`
-
-#### 6. Startup GummiArm teleoperation node (optional, note: possibly out-of-date as of 14/11/17)
-* Shut down the HMI node if already running.
-* Make sure the 'teleop' parameter in the 'gummi.yaml' file for your clone is set to 1, then restart the interface node.
-* The teleoperation node does the inverse kinematics for the arm:
-
-     `roslaunch gummi_teleop teleop.launch`
-
-* The arm should now be controllable with Cartesian velocities
-
-#### 7. Startup SpaceNavigator joystick driver (optional)
-* This launches the ROS driver for the 3DConnexion SpaceNavigator:  
-
-    `roslaunch gummi_teleop spacenav.launch`
-
-* You should now have control of the arm with the SpaceNavigator joystick. Like [this](https://youtu.be/QEHxqkwRZZE).
