@@ -8,14 +8,14 @@
 
     `sudo  apt-get install python-wxgtk3.0`
 
-* Install ROS dependencies (assuming ROS Indigo installed):
+* Install ROS dependencies (assuming ROS Kinetic Kame installed):
     * dynamixel_motor: http://wiki.ros.org/dynamixel_motor, e.g.:
 
-    `sudo apt-get install ros-indigo-dynamixel-motor`
+    `sudo apt-get install ros-kinetic-dynamixel-motor`
 
     * spacenav_node: http://wiki.ros.org/spacenav_node, e.g.:
 
-    `sudo apt-get install ros-indigo-spacenav-node`
+    `sudo apt-get install ros-kinetic-spacenav-node`
 
     * ROS MoveIt!: http://moveit.ros.org/install/
 
